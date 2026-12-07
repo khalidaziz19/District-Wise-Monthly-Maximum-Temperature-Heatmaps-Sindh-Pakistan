@@ -38,12 +38,6 @@ MAX_TEMP_DATE	Date of maximum temperature
 N_DAYS	Number of days with available observations
 Configuration
 python
-CSV = "sindh_monthly_temperature_2025_NASA.csv"
-
-MIN_DAYS = 20
-HIGHLIGHT = 5
-
-OUTPUT_FOLDER = "district_temperature_plots"
 
 CSV: Input temperature dataset.
 MIN_DAYS: Minimum observation days required.
